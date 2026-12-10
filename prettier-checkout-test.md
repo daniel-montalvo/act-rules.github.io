@@ -1,3 +1,3 @@
 # Prettier checkout test
 
--    This bullet has extra indentation.
+- This bullet has extra indentation.
